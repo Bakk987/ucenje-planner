@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Vodič za učenje",
+    "slug": "vodic-za-ucenje",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.vodiczaucenje",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.vodiczaucenje"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Aplikacija pristupa fotografijama samo kada odabereš slike materijala za učenje.",
+          "cameraPermission": "Aplikacija koristi kameru samo kada fotografišeš materijale za učenje.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-sharing",
+      "expo-status-bar"
+    ],
+    "scheme": "vodiczaucenje",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

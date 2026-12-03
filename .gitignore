@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Env files (keep .env.example)
+.env
+.env*.local
+
+# Build / tooling output
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Expo
+.expo/
+
+# OS
+.DS_Store
